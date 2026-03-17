@@ -1,8 +1,8 @@
 [
   {
-    "id": "ornek-liste",
-    "name": "Örnek Liste",
-    "description": "Test amaçlı örnek liste",
-    "url": "https://raw.githubusercontent.com/ulascim/eksi-suzgec-lists/main/lists/ornek-liste.json"
+    "id": "suzgec-v1",
+    "name": "Engellenenler",
+    "description": "Ana süzgeç listesi",
+    "url": "https://raw.githubusercontent.com/ulascim/eksi-suzgec-lists/main/lists/suzgec-v1.json"
   }
 ]
