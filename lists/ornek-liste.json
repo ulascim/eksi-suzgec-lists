@@ -1,0 +1,9 @@
+{
+  "name": "Örnek Liste",
+  "description": "Test amaçlı örnek liste",
+  "authors": [
+    "ornek-kullanici-1",
+    "ornek-kullanici-2"
+  ],
+  "format": "eksi-suzgec-v1"
+}
