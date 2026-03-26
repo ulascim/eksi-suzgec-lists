@@ -4,5 +4,11 @@
     "name": "Engellenenler",
     "description": "Ana süzgeç listesi",
     "url": "https://raw.githubusercontent.com/ulascim/eksi-suzgec-lists/main/lists/suzgec-v1.json"
+  },
+  {
+    "id": "suzgec-v2",
+    "name": "Engellenenler v2",
+    "description": "Güncellenmiş süzgeç listesi",
+    "url": "https://raw.githubusercontent.com/ulascim/eksi-suzgec-lists/main/lists/suzgec-v2.json"
   }
 ]
