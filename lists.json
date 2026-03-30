@@ -10,5 +10,11 @@
     "name": "Engellenenler v2",
     "description": "Güncellenmiş süzgeç listesi",
     "url": "https://raw.githubusercontent.com/ulascim/eksi-suzgec-lists/main/lists/suzgec-v2.json"
+  },
+  {
+    "id": "suzgec-v3",
+    "name": "Engellenenler v3",
+    "description": "Güncellenmiş süzgeç listesi",
+    "url": "https://raw.githubusercontent.com/ulascim/eksi-suzgec-lists/main/lists/suzgec-v3.json"
   }
 ]
